@@ -10,6 +10,7 @@ using MongoDB.Driver;
 using System.IdentityModel.Tokens.Jwt;
 using System.Security.Claims;
 using NameSaverBackend.Models;
+using BCrypt.Net;
 
 var builder = WebApplication.CreateBuilder(args);
 
